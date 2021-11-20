@@ -8,6 +8,7 @@ To start writing front-end, you should:
 
 ## Preparation
 Install NodeJS
+
 Install Visual Studio Code or other IDE that supports SolidJS with an Extension.
 
 ## Start to develop UI with SolidJS
