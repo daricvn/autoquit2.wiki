@@ -13,12 +13,15 @@ Name: Parameter Key Name (will explain later)
 
 Autoquit Control Type: The appearance type of the control
 
+![](https://i.imgur.com/TsRABzf.png)
 
 ## AutoquitFunction
 AutoquitFunction is the core of an automation task. This interface stand for an individual task, for example: Left Click, Right Click, Keyboard Enter
 
 AutoquitFunction should have a list of Pre-defined controls, which are mentioned above, to teach how Autoquit.Core should display it on the UI.
 and the Execute() method, which will be invoked by autoquit when the task is executed
+
+![For example: This function has 2 controls when it renders on the User Interface](https://i.imgur.com/mnMnUA4.png)
 
 Execute will receive a mapset of user message, which follows this format: Paramater Key Name: Value of it
 
@@ -35,3 +38,5 @@ In the mapset, it should also include other information, and is hard-coded in fo
 "_wndRect": Contains the location and size of the target window.
 
 To understand more, please see Autoquit.Foundation.
+
+![This is how the Execute() function is handled](https://i.imgur.com/OZYR1eB.png)
