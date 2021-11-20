@@ -3,10 +3,15 @@ Autoquit.Core is the main User Interface of Autoquit. Autoquit.Core provide the 
 Autoquit.Core should also provide a set of class, which stand for UI component to let module developer write their own module by using those pre-defined UI set
 
 ## Pre-defined UI Set
+
 Autoquit.Core pre-defined UI is the AutoquitControl class, this includes:
+
 Index: Index of appearance on the UI
+
 Name: Parameter Key Name (will explain later)
+
 Autoquit Control Type: The appearance type of the control
+
 
 ## AutoquitFunction
 AutoquitFunction is the core of an automation task. This interface stand for an individual task, for example: Left Click, Right Click, Keyboard Enter
