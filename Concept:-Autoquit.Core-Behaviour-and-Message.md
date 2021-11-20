@@ -1,5 +1,6 @@
 # What is Autoquit.Core
 Autoquit.Core is the main User Interface of Autoquit. Autoquit.Core provide the ability to load alib module and all localization files.
+
 Autoquit.Core should also provide a set of class, which stand for UI component to let module developer write their own module by using those pre-defined UI set
 
 ## Pre-defined UI Set
@@ -15,6 +16,7 @@ Autoquit Control Type: The appearance type of the control
 
 ## AutoquitFunction
 AutoquitFunction is the core of an automation task. This interface stand for an individual task, for example: Left Click, Right Click, Keyboard Enter
+
 AutoquitFunction should have a list of Pre-defined controls, which are mentioned above, to teach how Autoquit.Core should display it on the UI.
 and the Execute() method, which will be invoked by autoquit when the task is executed
 
