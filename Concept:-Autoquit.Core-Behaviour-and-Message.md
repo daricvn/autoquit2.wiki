@@ -23,6 +23,8 @@ and the Execute() method, which will be invoked by autoquit when the task is exe
 
 ![For example: This function has 2 controls when it renders on the User Interface](https://i.imgur.com/mnMnUA4.png)
 
+_For example: This function has 2 controls when it renders on the User Interface_
+
 Execute will receive a mapset of user message, which follows this format: Paramater Key Name: Value of it
 
 For example, if the Autoquit Function has a UI component as a checkbox, the name is "should-ignore". Then when the task is executed, the Execute() should receive a parameter like this:
@@ -40,3 +42,5 @@ In the mapset, it should also include other information, and is hard-coded in fo
 To understand more, please see Autoquit.Foundation.
 
 ![This is how the Execute() function is handled](https://i.imgur.com/OZYR1eB.png)
+
+_This is how the Execute() function is handled_
