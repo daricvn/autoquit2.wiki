@@ -17,13 +17,19 @@ Autoquit Control Type: The appearance type of the control
 AutoquitFunction is the core of an automation task. This interface stand for an individual task, for example: Left Click, Right Click, Keyboard Enter
 AutoquitFunction should have a list of Pre-defined controls, which are mentioned above, to teach how Autoquit.Core should display it on the UI.
 and the Execute() method, which will be invoked by autoquit when the task is executed
+
 Execute will receive a mapset of user message, which follows this format: Paramater Key Name: Value of it
+
 For example, if the Autoquit Function has a UI component as a checkbox, the name is "should-ignore". Then when the task is executed, the Execute() should receive a parameter like this:
 {
     "should-ignore": true/false
 }
 
+
 In the mapset, it should also include other information, and is hard-coded in follow key name
+
 "_hWnd": Contains the Id of target Window
+
 "_wndRect": Contains the location and size of the target window.
+
 To understand more, please see Autoquit.Foundation.
