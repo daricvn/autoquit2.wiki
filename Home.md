@@ -1,1 +1,3 @@
-Welcome to the autoquit2 wiki!
+Main working branch: dev
+Sprint branch: canary
+Most stable: master
