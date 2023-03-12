@@ -14,7 +14,7 @@ Built module (as a dll set, including main dll and its references) should be com
 - To work on: dev
 - Sprint branch: canary
 
-Whenever you implement a new branch, follow this naming rule: <ticket number>-<branch description>
+Whenever you implement a new branch, follow this naming rule: `<ticket number>-<branch description>`
 
 ## Coding Principles
 - Do follow SOLID principles
