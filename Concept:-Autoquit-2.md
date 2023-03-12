@@ -9,7 +9,7 @@ Autoquit features are added by a set of modules, each module should contain its 
 
 Built module (as a dll set, including main dll and its references) should be compressed in a format called Alib (using Alib.Packaging tool, provided in the source code) to load in Autoquit (See ModuleManager)
 
-## Git Branching
+# Git Branching
 - Main Branch: master
 - To work on: dev
 - Sprint branch: canary
