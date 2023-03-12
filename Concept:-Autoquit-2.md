@@ -16,6 +16,8 @@ Built module (as a dll set, including main dll and its references) should be com
 
 Whenever you implement a new branch, follow this naming rule: `<ticket number>-<branch description>`
 
+Always leave a meaningful commit message, a summary of things you did in the commit
+
 ## Coding Principles
 - Do follow SOLID principles
 - Do add compiler rules on working on multi-platform code
