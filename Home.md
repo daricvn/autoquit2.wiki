@@ -7,7 +7,7 @@ Whenever you implement a new branch, follow this naming rule: `<ticket number>-<
 
 Always leave a meaningful commit message, a summary of things you did in the commit
 
-## Coding Principles
+# Coding Principles
 - Do follow SOLID principles
 - Do add compiler rules on working on multi-platform code
 - Do wrapping code consistently when using if-else clauses. I.E. 
@@ -30,7 +30,7 @@ else
 ```
 - Do NOT use `public static fields`, use `public static Property` instead.
 
-## Naming Rule
+# Naming Rule
 - Constant Variable: `ALL_CAPS`
 - Private Fields: `_privateFields`
 - Private Static Fields: `m_privateStaticFields`
